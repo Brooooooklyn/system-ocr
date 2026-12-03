@@ -18,7 +18,7 @@ napi-derive = "3.0.0"
 [target.'cfg(target_os = "windows")'.dependencies]
 file_type = "0.9"
 futures = "0.3"
-windows = { version = "0.62.0", features = [
+windows = { version = "0.101.0", features = [
   "Foundation_Collections",
   "Foundation",
   "Globalization",
